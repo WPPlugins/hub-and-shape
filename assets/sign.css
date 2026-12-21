@@ -1,0 +1,59 @@
+.wrap.hs-sign{max-width:620px;margin:clamp(24px,6vh,76px) auto;padding:0 16px 24px;box-sizing:border-box;font:16px/1.55 system-ui,-apple-system,sans-serif;color:#26332d}
+.hs-sign header,.hs-sign .hs-go,.hs-sign .hs-status{display:flex;align-items:center;gap:12px}
+.hs-sign header{margin:0 0 22px;font-size:20px;letter-spacing:-.5px}
+.hs-sign header img{border-radius:12px}
+.hs-sign .hs-panel,.hs-sign details{border:1px solid #dce3dd;border-radius:20px;background:white;box-shadow:0 8px 26px #193d2910;overflow-wrap:anywhere}
+.hs-sign .hs-panel{padding:clamp(21px,5vw,40px)}
+.hs-sign .hs-status{background:#ebf2ec;color:#355941;border-radius:24px;padding:6px 13px;font-size:14px;font-weight:600;width:fit-content;gap:8px}
+.hs-sign .hs-status:before{content:"";background:#508060;width:8px;height:8px;border-radius:50%}
+.hs-sign h1{color:#26332d;font:700 clamp(26px,4vw,34px)/1.2 system-ui;letter-spacing:-.9px;margin:20px 0 12px;padding:0}
+.hs-sign p{color:#48584f;margin:0 0 24px;font-size:16px;line-height:1.55}
+.hs-sign .hs-go{justify-content:center;text-align:center;min-height:50px;border-radius:13px;color:#fff;background:#304f40;text-decoration:none;font-weight:600;padding:4px 16px}
+.hs-sign .hs-go:hover{background:#20382e;color:white}
+.hs-sign .hs-go span{font-size:22px}
+.hs-sign .hs-note{font-size:14px;color:#58665e;margin:16px 0 0}
+.hs-sign details{margin-top:14px;background:#f6f6f2;box-shadow:none;font-size:15px}
+.hs-sign summary{cursor:pointer;padding:17px 22px;font-weight:600}
+.hs-sign ol{padding:0 22px 14px 14px;margin-top:0}
+.hs-sign li{margin-bottom:10px}
+.hs-sign li a{color:#315640}
+.hs-sign :is(summary,a):focus-visible{outline:3px solid #69876b;outline-offset:3px}
+@media(max-width:480px){.wrap.hs-sign{padding:0 12px 18px 3px}.hs-sign .hs-go{padding:6px 9px;gap:6px}}
+.wrap.hs-sign{max-width:490px}
+.hs-sign header{justify-content:center}
+.hs-sign .hs-panel{text-align:center}
+.hs-sign .hs-symbol{width:64px;height:64px;border-radius:22px;display:grid;place-items:center;background:#e8efe8;color:#355640;margin:0 auto}
+.hs-sign h1{font-size:clamp(25px,4vw,30px)}
+.hs-sign .hs-panel details{border:0;background:none;box-shadow:none;margin:12px 0 0;border-radius:0;overflow:visible}
+.hs-sign summary{display:flex;justify-content:center;align-items:center;gap:8px;min-height:44px;padding:2px;color:#395747;font-size:14px;list-style:none}
+.hs-sign summary::-webkit-details-marker{display:none}
+.hs-sign summary span{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;border:1.4px solid currentColor;font-size:13px}
+.hs-sign details p,.hs-sign details ol{text-align:left;font-size:15px;margin:12px 0 0}
+.hs-sign details ol{padding:0 0 0 22px}
+.hs-sign .hs-admin summary{text-decoration:underline}
+.hs-sign .hs-panel{padding-bottom:19px}
+body.hs-entry{margin:0;background:#f4f3ef;color:#26332d}
+.hs-entry main{padding:max(12px,env(safe-area-inset-top)) 12px max(24px,env(safe-area-inset-bottom))}
+.hs-entry .hs-sign{padding:0;margin:clamp(20px,10vh,100px) auto}
+.hs-sign .hs-go{box-sizing:border-box;min-height:54px;line-height:1.35}
+.hs-sign .hs-progress{display:block;margin:19px auto 0;font-weight:600;color:#506858;font-size:14px}
+.hs-sign .hs-progress+h1{margin-top:4px}
+.hs-sign .hs-check{display:block;margin:6px auto 0;line-height:1.5;padding:12px 0;font-weight:600;color:#355941;font-size:15px}
+.hs-sign .hs-check+details{margin-top:0;border-top:1px solid #e3e8e3;padding-top:6px}
+.hs-sign .hs-other summary{font-size:16px;min-height:48px}
+.hs-sign .hs-other summary span{border:0;font-size:22px}
+.hs-sign .hs-other[open] summary span{transform:rotate(45deg)}
+.hs-sign .hs-other .hs-alt{display:flex;align-items:center;justify-content:center;min-height:48px;background:#f2f5f1;border-radius:12px;margin:6px 0;font-weight:600;padding:3px 10px;color:#304f40;text-decoration:none}
+.hs-sign .hs-other .hs-alt:hover{background:#e4eee5}
+.hs-sign .hs-other+details{border-top:1px solid #e5e8e5;margin-top:8px;padding-top:6px}
+.hs-sign .hs-panel .hs-keep-note{margin:12px 0 0;font-size:14px;color:#58665e}
+.hs-sign .hs-wp,.hs-sign .hs-panel>.hs-alt{display:flex;justify-content:center;align-items:center;box-sizing:border-box;min-height:50px;text-decoration:none;background:#edf2ed;border:1px solid #dbe4dc;color:#294936;font-weight:600;margin-top:10px;border-radius:13px;padding:8px 10px}
+.hs-sign .hs-panel>.hs-alt:hover{background:#e0eadf}
+.hs-sign .hs-keep:not([hidden]){display:flex;justify-content:center;align-items:center;gap:9px;min-height:46px;margin-top:6px;color:#42574a;font-size:15px;cursor:pointer}
+.hs-sign .hs-keep input{appearance:auto;width:18px;height:18px;margin:0;accent-color:#304f40}
+.hs-sign .hs-keep input:before{content:none!important}
+.hs-sign .hs-panel .hs-other{margin-top:2px}
+.hs-sign .hs-version{display:block;text-align:center;font-size:12px;color:#637064;margin-top:16px}
+.hs-sign .hs-install-local button.hs-go,.hs-sign .hs-install button.hs-go{width:100%;border:0;cursor:pointer;font-family:inherit;font-size:16px;overflow-wrap:anywhere}
+.hs-sign .hs-install button:disabled{opacity:.7;cursor:wait}
+.hs-sign .hs-install [hidden]{display:none}

@@ -1,0 +1,20 @@
+#hs-pair{width:min(416px,94vw);max-height:92dvh;box-sizing:border-box;padding:26px 20px 16px;border:none;border-radius:22px;color:#25372f;font:16px/1.5 system-ui;text-align:center;overflow:auto}
+#hs-pair::backdrop{background:#f4f3ef}
+#hs-pair header{font-size:18px;color:#41634f;font-weight:700}
+#hs-pair h1{font:700 25px/1.2 system-ui;margin:20px 0 10px;padding:0;color:inherit}
+#hs-pair p{font:inherit;color:#506057;margin:10px 0 18px}
+#hs-pair button,#hs-pair a{display:block;box-sizing:border-box;width:100%;padding:14px 8px;border:0;border-radius:14px;color:white;background:#304f40;font:600 16px system-ui;cursor:pointer}
+#hs-pair .exit,#hs-pair a,#hs-pair summary{background:transparent;color:#304f40;cursor:pointer;font-size:15px;padding:14px 0}
+#hs-pair details{margin-bottom:16px;border-bottom:1px solid #dbe4dc}
+#hs-pair label{font-weight:600}
+#hs-pair input{display:block;box-sizing:border-box;text-align:center;width:100%;font:22px system-ui;letter-spacing:4px;padding:10px;border-radius:12px;border:1px solid #809789;margin:10px 0 14px}
+#hs-pair svg{width:100%;max-width:240px;height:auto}
+#hs-pair [role=alert]:empty{display:none}
+#hs-pair button:disabled{opacity:.6}
+#hs-pair a.primary{background:#304f40;color:white;text-decoration:none;font-size:16px}
+#hs-pair a[hidden]{display:none}
+#hs-pair strong{overflow-wrap:anywhere}
+#hs-pair .rescue:not(:empty){border-top:1px solid #dae2dd;margin-top:22px;padding:10px 0}
+#hs-pair .rescue p{font-size:15px}
+#hs-pair .rescue button{background:#eaf1eb;color:#304f40}
+#hs-pair pre{font:17px/1.65 monospace;white-space:pre-wrap}

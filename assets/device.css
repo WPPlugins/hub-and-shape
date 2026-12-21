@@ -1,0 +1,21 @@
+body.login{background:#f4f3ef;color:#26332d}body.login #login{width:min(390px,92vw);padding-top:6vh}
+body.login h1 a{background-image:url(icon-192.png);background-size:58px;width:58px;height:58px;border-radius:16px}
+body.login form{border:1px solid #dee5dc;border-radius:20px;box-shadow:0 8px 32px #264d3910;padding:25px}
+body.login .button-primary{background:#304f40;border-color:#304f40;border-radius:12px;width:100%;min-height:48px;font-size:16px;font-weight:600}
+body.login .button-primary:hover,body.login .button-primary:focus{background:#213b30;border-color:#213b30}
+body.login input.input,#hs-device select{border:1px solid #899b8c;border-radius:10px;min-height:48px;font-size:16px;width:100%}
+body.login .forgetmenot{float:none!important;display:flex;align-items:center;gap:6px;min-height:44px;margin-bottom:12px!important}
+#hs-device{background:#f1f5ef;padding:14px;border-radius:12px;margin-bottom:18px}
+#hs-device small{font-size:13px;line-height:1.45;display:block}
+#hs-device select{margin:6px 0 10px}
+body.login #loginform .button-primary{height:auto;min-height:48px;font-size:16px}body.login #rememberme:checked{background:#304f40;border-color:#304f40}
+body.login .hs-totp #authcode{font-size:23px;letter-spacing:.12em;text-align:center;box-sizing:border-box;margin:6px 0 12px}
+body.login .hs-totp .two-factor-prompt{margin-bottom:16px;font-size:16px}
+#hs-code-help{margin:0 0 16px;border-radius:12px;padding:14px;background:#eff4ef;overflow-wrap:anywhere}
+body.login #hs-code-help p{margin:0;font-size:15px;line-height:1.45}
+#hs-code-help a{display:block;color:#304f40;font-weight:600;padding:12px 0 6px;font-size:16px}
+#hs-code-help small{display:block;font-size:14px}
+body.login .hs-login-title{color:#213b30;font:700 clamp(21px,5vw,25px)/1.2 system-ui;letter-spacing:-.6px;margin:0 0 18px}
+body.login #hs-code-help summary{color:#304f40;font-weight:600;cursor:pointer;padding:10px 0 2px;font-size:15px}
+body.login #login_error{background:#fff0e9;border:0;border-radius:14px;padding:14px;color:#782e20;box-shadow:none;margin-bottom:12px}
+@media(max-height:700px){body.login #login{padding-top:12px}body.login #login h1 a{margin-bottom:10px}}

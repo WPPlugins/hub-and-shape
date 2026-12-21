@@ -1,0 +1,15 @@
+import BinaryBitmap from '@zxing/library/es2015/core/BinaryBitmap';
+import HybridBinarizer from '@zxing/library/es2015/core/common/HybridBinarizer';
+import RGBLuminanceSource from '@zxing/library/es2015/core/RGBLuminanceSource';
+import QRCodeReader from '@zxing/library/es2015/core/qrcode/QRCodeReader';
+import Code128Reader from '@zxing/library/es2015/core/oned/Code128Reader';
+const readers=[new Code128Reader(),new QRCodeReader()];
+export function read(frame) {
+ const {width,height,data}=frame, pixels=new Uint8ClampedArray(width*height);
+ for(let i=0,j=0;i<pixels.length;i++,j+=4)pixels[i]=(data[j]+2*data[j+1]+data[j+2])>>2;
+ const bitmap=new BinaryBitmap(new HybridBinarizer(new RGBLuminanceSource(pixels,width,height)));
+ for(const reader of readers){
+   try{return reader.decode(bitmap).getText();}catch{}finally{reader.reset();}
+ }
+ return '';
+}
